@@ -29,3 +29,11 @@ Harness/macos/Assets/
 .DS_Store
 .env
 .env.*
+
+# Local installation artifacts and private workspace handoffs.
+/Microsoft/
+/source-download/
+/printlab-source.zip
+/result.json
+/Context/installation-handoff.md
+/Context/roles/
