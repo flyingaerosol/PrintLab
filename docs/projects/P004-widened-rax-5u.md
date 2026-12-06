@@ -8,8 +8,16 @@ Updated 6 December 2026. Historical local project folder is named Rax-6U; the ac
 - Base cover footprint: 309.8 × 171.5 mm. Equipment supports are separate from the base.
 - Latest base candidate v5: 1.2 mm central skin, protected outer 4 mm mounting rim at 2.75 mm thickness, reinforced 8 mm perimeter and 3 mm wide corner-to-corner X ridges, with maximum top height 3 mm. Ventilation uses 44 circular holes of 18 mm diameter. Strength equivalence is not established.
 - U1: ARRIS CM8200, reported 44 mm thick lying flat; mounting work deferred.
-- U2: Omada ER7412-M2. U3: OC300. Both currently use identical four-side-ear prototype geometry with undrilled device attachment webs. Actual chassis attachment positions, fit and strength remain unverified. U4 allocation is pending.
-- Latest offline H2S layout contains the base and eight ears, with broad ear faces down. Planning slice estimate: 5 h 19 min 33 s and 175.26 g. Material/profile choices are planning placeholders; no printer operation or physical acceptance is recorded.
+- U2 uses the Omada ER7212PC as a transition router. The earlier ER7412-M2 and OC300 prototypes used identical four-side-ear geometry with undrilled device attachment webs. Those prototypes remain unverified.
+- The earlier H2S planning slice for the base and eight prototype ears estimated 5 h 19 min 33 s and 175.26 g. That estimate applies to that layout only.
+
+## ER7212PC transition mount and H2S plate
+
+- The 44 mm faceplate uses a 227 × 36 mm opening for the [226 × 131 × 35 mm ER7212PC chassis](https://www.tp-link.com/au/business-networking/omada-router-integrated-router/er7212pc/v2/). Short ledges on the faceplate and two independent rear supports carry the chassis edges. The centre remains open for the feet and rear power cable.
+- The 318.275 mm nominal front hole span comes from the 236.525 mm stock span and 81.75 mm widening. The stock 170 mm side edges and two 35 mm post depths give a 240 mm nominal outside depth. The rear supports reach 130 mm forward. M6 × 20 mm screws and nuts use the original equipment holes, with heads outside the rack and nuts inside.
+- The v3 geometry fits six objects on the 340 × 320 mm H2S bed: one vented 5U side panel, two flat cable holders, the vented faceplate, and both rear supports. The twelve 33 × 31 mm panel openings remove 29.9% of the stock solid volume. The rear supports retain full mounting tabs and add gussets while using 10.2% less solid volume than v2.
+- The cable holders sit on their broad backing faces at Z = 0. If Studio flags floating regions, enable supports on the holders and turn off **On build plate only** so support can reach inside the openings. Check the sliced preview for support access and faceplate brim clearance.
+- [Editable generator](../../Project/P004-Rax-6U/Design/er7212pc_mount_plate.py) uses Python and `manifold3d`. It expects the local `Exports/H2S-side-panel-and-two-holders.3mf` as input and writes the combined v3 3MF. Archive, mesh and bed-bound checks passed. The v3 plate has no recorded Studio slice or physical fit/load test.
 
 ## Reusing existing round-hole frame prints
 
